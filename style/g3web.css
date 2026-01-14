@@ -84,6 +84,19 @@ header img{
   margin: 0 auto;
   padding: 50px 20px;
 }
+
+.team{
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  height: auto;
+  margin: 0 auto;
+  
+}
+.team-image{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
 /* responsive medis quary */
 @media screen and (max-width: 576px) {
     .navbar{
